@@ -396,6 +396,10 @@ html,body{overflow-x:clip}
 .email-float:active{transform:translateY(3px);box-shadow:0 2px 0 #7A5200,0 10px 20px rgba(0,0,0,.5)}
 .email-float span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media(max-width:560px){.email-float{right:12px;bottom:12px;padding:12px 15px;font-size:13px}}
+.wa-float{position:fixed;left:18px;bottom:18px;z-index:80;display:inline-flex;align-items:center;gap:9px;padding:13px 18px;border-radius:999px;background:#25D366;color:#06310f;font-weight:800;font-size:14px;text-decoration:none;box-shadow:0 6px 0 #128C4A,0 18px 34px rgba(0,0,0,.5);transition:transform .18s ease,box-shadow .18s ease}
+.wa-float:hover{transform:perspective(700px) rotateX(6deg) translateY(-2px)}
+.wa-float:active{transform:translateY(3px);box-shadow:0 2px 0 #128C4A,0 10px 20px rgba(0,0,0,.5)}
+@media(max-width:560px){.wa-float{left:12px;bottom:12px;padding:12px 15px;font-size:13px}}
 /* ---------- SITE-WIDE STATIC 3D (visible at rest, every section) ---------- */
 section{perspective:1400px;perspective-origin:50% 0}
 .why-grid .why-card:nth-child(odd),.services-grid .service:nth-child(odd),.portfolio-grid .work-card:nth-child(odd),.process .step:nth-child(odd),.skills-grid .skill:nth-child(odd){--ry:-3.4deg;--rx:1.8deg}
@@ -426,6 +430,8 @@ section{perspective:1400px;perspective-origin:50% 0}
 @media(max-width:560px){.hero h1{font-size:clamp(40px,11.5vw,48px)}.hero h1::after{width:104px;margin-top:14px}}
 
 </style>
+<link rel="canonical" href="https://sohag-portfolio-murex.vercel.app/">
+<meta property="og:url" content="https://sohag-portfolio-murex.vercel.app/">
 </head>
 <body>
 
@@ -749,6 +755,26 @@ section{perspective:1400px;perspective-origin:50% 0}
   </section>
 
   <!-- FAQ -->
+  <section id="reviews">
+    <div class="sec-head"><p class="kicker">Client Reviews</p><h2>What clients say</h2>
+    <p style="max-width:640px;margin:10px auto 0;color:var(--ink-2)">Every review below is from a real, verified client on Upwork — the same rating clients see when they hire me there.</p></div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;max-width:1000px;margin:26px auto 0">
+      <div class="card" style="text-align:center;padding:28px 20px">
+        <div style="font-size:30px;letter-spacing:4px;color:var(--gold-bright)" aria-hidden="true">★★★★★</div>
+        <b style="display:block;font-size:34px;margin-top:8px">4.87 / 5</b>
+        <span style="color:var(--ink-2)">Average client rating</span>
+      </div>
+      <div class="card" style="text-align:center;padding:28px 20px">
+        <b style="display:block;font-size:34px">24</b>
+        <span style="color:var(--ink-2)">Verified client reviews on Upwork</span>
+      </div>
+      <div class="card" style="text-align:center;padding:28px 20px">
+        <b style="display:block;font-size:34px">100%</b>
+        <span style="color:var(--ink-2)">Job Success Score</span>
+      </div>
+    </div>
+    <p style="text-align:center;margin-top:24px"><a class="btn btn-gold" href="https://www.upwork.com/freelancers/~01016824271b80ad9d" target="_blank" rel="noopener">Read My Reviews on Upwork</a></p>
+  </section>
   <section id="faq">
     <div class="sec-head"><p class="kicker">FAQ</p><h2>Common questions</h2></div>
     <div class="faq">
@@ -781,6 +807,7 @@ section{perspective:1400px;perspective-origin:50% 0}
 </footer>
 
 <a class="email-float" href="mailto:t2289120@gmail.com" aria-label="Email Sohag at t2289120@gmail.com"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>t2289120@gmail.com</span></a>
+<a class="wa-float" href="https://wa.me/8801938454742?text=Hi%20Sohag%2C%20I%27m%20interested%20in%20your%20Reddit%20growth%20and%20crypto%20marketing%20services." target="_blank" rel="noopener" aria-label="Chat with Sohag on WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.8l.5-.6c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg><span>Chat on WhatsApp</span></a>
 
 <script>
 // Portfolio filter
