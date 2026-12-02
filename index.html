@@ -151,7 +151,7 @@ h1,h2,h3{letter-spacing:-.015em;line-height:1.15;margin:0}
 .hero-card-foot span{font-size:13px;color:var(--muted)}
 .price-chip{border:1px solid var(--gold);background:var(--accent-soft);color:#FFC94D;padding:8px 12px;border-radius:7px;font-weight:700;white-space:nowrap;font-size:14px}
 .price-chip small{color:var(--muted);font-weight:600}
-.rating-strip{display:flex;gap:12px;align-items:center;margin-top:14px;background:linear-gradient(90deg,rgba(255,176,32,.10),rgba(255,176,32,.02)),var(--surface);border:1px solid rgba(212,175,55,.30);border-radius:var(--radius);padding:12px 16px;box-shadow:0 0 16px rgba(255,176,32,.07)}
+.rating-strip{display:flex;gap:12px;align-items:center;margin-top:30px;position:relative;z-index:6;background:linear-gradient(90deg,rgba(255,176,32,.10),rgba(255,176,32,.02)),var(--surface);border:1px solid rgba(212,175,55,.30);border-radius:var(--radius);padding:12px 16px;box-shadow:0 0 16px rgba(255,176,32,.07)}
 .rating-strip .score{font-size:22px;font-weight:800;line-height:1}
 .stars{color:#FFB020;letter-spacing:2px;font-size:13px}
 .rating-strip p{margin:0;font-size:13px;color:var(--muted);line-height:1.4}
@@ -336,7 +336,7 @@ section{padding:72px 0 0}
 .final p{max-width:540px;margin:0 auto 24px;opacity:.9;font-size:16px}
 .final .btn{font-size:15px;padding:14px 24px}
 .final .signoff{font-size:13px;margin:18px 0 0;opacity:.78}
-footer{padding:32px 0 158px;color:var(--muted);font-size:13.5px}
+footer{padding:32px 0 104px;color:var(--muted);font-size:13.5px}
 .footer-inner{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px}
 footer a{font-weight:600;color:var(--ink)}
 .footnote{margin-top:10px;font-size:12px}
@@ -360,19 +360,8 @@ html,body{overflow-x:clip}
 .float-badge{position:absolute;z-index:4;display:flex;align-items:center;gap:9px;padding:10px 13px;border-radius:10px;background:linear-gradient(145deg,rgba(58,43,14,.96),rgba(23,20,16,.96));border:1px solid rgba(255,200,80,.55);box-shadow:0 18px 34px rgba(0,0,0,.55),0 4px 0 rgba(122,101,48,.55),0 0 20px rgba(255,176,32,.16);transform-style:preserve-3d}
 .float-badge b{font-size:17px;line-height:1;color:var(--gold-bright)}
 .float-badge span{font-size:11.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-2);line-height:1.25}
-.badge-jss{top:2px;left:-4px;transform:translateZ(74px) rotateY(10deg) rotateX(-4deg)}
-.badge-reddit{bottom:96px;right:-2px;transform:translateZ(64px) rotateY(-10deg) rotateX(4deg)}
-/* rotating wireframe gold cube — the 3D model motif */
-.cube-scene{position:absolute;top:-30px;right:14px;width:72px;height:72px;perspective:600px;z-index:5;pointer-events:none}
-.cube{position:relative;width:100%;height:100%;transform-style:preserve-3d;animation:cubespin 18s linear infinite}
-.cube i{position:absolute;inset:0;display:block;border:1.5px solid rgba(255,200,80,.75);background:rgba(255,176,32,.10);box-shadow:inset 0 0 18px rgba(255,176,32,.14)}
-.cube .f1{transform:rotateY(0deg) translateZ(36px)}
-.cube .f2{transform:rotateY(90deg) translateZ(36px)}
-.cube .f3{transform:rotateY(180deg) translateZ(36px)}
-.cube .f4{transform:rotateY(-90deg) translateZ(36px)}
-.cube .f5{transform:rotateX(90deg) translateZ(36px)}
-.cube .f6{transform:rotateX(-90deg) translateZ(36px)}
-@keyframes cubespin{from{transform:rotateX(-18deg) rotateY(0deg)}to{transform:rotateX(-18deg) rotateY(360deg)}}
+.badge-jss{top:-12px;left:-8px;transform:translateZ(74px) rotateY(10deg) rotateX(-4deg)}
+.badge-reddit{top:64px;right:-2px;transform:translateZ(64px) rotateY(-10deg) rotateX(4deg)}
 /* every card becomes a shallow 3D object */
 .why-grid,.services-grid,.portfolio-grid,.process,.skills-grid,.about-grid,.two-col,.hire-grid{perspective:1300px;perspective-origin:50% 0}
 .card{transform-style:preserve-3d;transform:perspective(1150px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(var(--ty,0px));transition:transform .4s cubic-bezier(.2,.7,.3,1),box-shadow .4s;box-shadow:0 1px 0 rgba(255,200,80,.10),0 6px 0 rgba(0,0,0,.22),0 22px 38px rgba(0,0,0,.42),0 0 22px rgba(255,176,32,.05)}
@@ -390,7 +379,7 @@ html,body{overflow-x:clip}
 .btn:active{transform:translateY(2px);box-shadow:0 1px 0 rgba(90,58,0,.55),0 6px 12px rgba(0,0,0,.35)}
 .btn-cv,.btn-outline{box-shadow:0 4px 0 rgba(0,0,0,.4),0 12px 22px rgba(0,0,0,.3)}
 .sec-head h2,.hero h1{text-shadow:0 2px 0 rgba(255,176,32,.14),0 10px 26px rgba(0,0,0,.45)}
-@media(max-width:900px){.badge-jss{left:0}.badge-reddit{right:0;bottom:110px}.cube-scene{top:-22px;right:8px;width:56px;height:56px}.cube .f1{transform:rotateY(0deg) translateZ(28px)}.cube .f2{transform:rotateY(90deg) translateZ(28px)}.cube .f3{transform:rotateY(180deg) translateZ(28px)}.cube .f4{transform:rotateY(-90deg) translateZ(28px)}.cube .f5{transform:rotateX(90deg) translateZ(28px)}.cube .f6{transform:rotateX(-90deg) translateZ(28px)}}
+@media(max-width:900px){.badge-jss{left:0}.badge-reddit{right:0;top:auto;bottom:110px}}
 @media(max-width:560px){.hero-card{--ry:-5deg;--rx:3deg}.float-badge{padding:8px 10px}.float-badge b{font-size:15px}.float-badge span{font-size:10.5px}}
 /* ---------- EMAIL BUTTON SYSTEM ---------- */
 .btn-email{background:linear-gradient(135deg,#FFD166,#FFB020 55%,#E08E00);color:#2A1A00;border:1px solid #FFE9A8;box-shadow:0 5px 0 #7A5200,0 16px 28px rgba(0,0,0,.42),0 0 22px rgba(255,176,32,.30)}
@@ -416,7 +405,7 @@ section{perspective:1400px;perspective-origin:50% 0}
 .credentials{transform:perspective(1100px) rotateX(3deg) rotateY(-2deg);box-shadow:0 8px 0 rgba(0,0,0,.22),0 20px 34px rgba(0,0,0,.42),0 0 18px rgba(255,176,32,.10)}
 .avail{transform:perspective(700px) rotateX(8deg);box-shadow:0 4px 0 rgba(122,101,48,.4),0 12px 22px rgba(0,0,0,.35),0 0 14px rgba(255,176,32,.12)}
 @media(max-width:560px){.why-grid .why-card,.services-grid .service,.portfolio-grid .work-card,.process .step,.skills-grid .skill,.about-grid .about-main,.about-grid .about-side,.two-col .focus-card,.hire-grid .hire-main,.hire-grid .price-card{--ry:0deg;--rx:1.4deg}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cube{animation:none;transform:rotateX(-18deg) rotateY(32deg)}.card,.hero-card,.rating-strip,.stats,.cv-banner,.proof-bar,.final,.faq details,.credentials,.avail,.email-float{transform:none}.card{transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.hero-card,.rating-strip,.stats,.cv-banner,.proof-bar,.final,.faq details,.credentials,.avail,.email-float{transform:none}.card{transition:none}}
 
 /* ---------- SIGNATURE NAME TREATMENT ---------- */
 .hero h1{font-family:"Playfair Display",Georgia,"Times New Roman",serif;font-size:clamp(46px,6.4vw,68px);font-weight:800;line-height:1.04;letter-spacing:.005em;margin:22px 0 12px;text-shadow:none;position:relative;z-index:0}
@@ -441,6 +430,8 @@ section{perspective:1400px;perspective-origin:50% 0}
 .btn-whatsapp:hover{background:linear-gradient(135deg,#4BEB8E,#2FE673 45%,#17A88F);color:#04331F}
 .btn-whatsapp svg{flex-shrink:0}
 /* ---------- FREE AUDIT ---------- */
+@media(min-width:861px){.audit-card{display:grid;grid-template-columns:1.08fr .92fr;column-gap:36px}.audit-card>*{grid-column:1}.audit-card .audit-side{grid-column:2;grid-row:1/-1;align-self:center;border-left:1px solid rgba(255,200,80,.25);padding-left:32px}.audit-card .audit-text{margin-bottom:0}}
+@media(max-width:860px){.audit-card .audit-side{border-top:1px solid rgba(255,200,80,.25);padding-top:18px;margin-top:20px}}
 .audit-card{border:2px solid var(--gold);padding:38px;background:linear-gradient(160deg,rgba(255,176,32,.13),rgba(255,176,32,.02) 55%),var(--surface);box-shadow:0 0 0 6px rgba(255,176,32,.10),0 24px 48px rgba(0,0,0,.5),0 0 38px rgba(255,176,32,.16)}
 .audit-card h2{font-size:clamp(26px,3.4vw,34px);font-weight:800;margin:0 0 12px}
 .audit-text{color:var(--ink-2);font-size:16.5px;max-width:640px;margin:0 0 20px}
@@ -601,7 +592,6 @@ section{perspective:1400px;perspective-origin:50% 0}
       </div>
 
       <div class="hero-visual">
-        <div class="cube-scene" aria-hidden="true"><div class="cube"><i class="f1"></i><i class="f2"></i><i class="f3"></i><i class="f4"></i><i class="f5"></i><i class="f6"></i></div></div>
         <div class="float-badge badge-jss" aria-hidden="true"><b>100%</b><span>Job<br>Success</span></div>
         <div class="float-badge badge-reddit" aria-hidden="true"><b>r/</b><span>Reddit<br>Growth</span></div>
         <div class="desk-scene" aria-label="Sohag Howlader's desk — his profile and recent work on the monitor">
@@ -761,6 +751,7 @@ section{perspective:1400px;perspective-origin:50% 0}
       <p class="kicker">Free offer</p>
       <h2>Free Reddit &amp; Community Audit</h2>
       <p class="audit-text">Planning a token launch or struggling to grow your community? I will review your subreddit, Discord/Telegram and social presence and send you a short, honest list of what to fix first. No charge, no obligation.</p>
+      <div class="audit-side">
       <p class="get-head">What the audit covers</p>
       <ul class="work-deliver">
         <li>Subreddit presence &amp; community rules-fit review</li>
@@ -773,6 +764,7 @@ section{perspective:1400px;perspective-origin:50% 0}
         <a class="btn btn-whatsapp" href="https://wa.me/8801938454742?text=Hi%20Sohag%2C%20I%27m%20interested%20in%20your%20Reddit%20growth%20and%20crypto%20marketing%20services." target="_blank" rel="noopener"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>Chat on WhatsApp</a>
       </div>
       <p class="audit-close">Built for Web3, DeFi &amp; NFT teams who want an honest outside view before spending on growth.</p>
+      </div>
     </div>
   </section>
 
@@ -979,7 +971,7 @@ section{perspective:1400px;perspective-origin:50% 0}
     <a class="btn btn-primary" href="https://www.upwork.com/freelancers/~01016824271b80ad9d" target="_blank" rel="noopener">Hire Sohag on Upwork</a>
     <a class="btn btn-cv" href="assets/sohag-cv.pdf" download="Sohag-Howlader-CV.pdf" style="margin-left:8px;background:rgba(0,0,0,.22);color:#FFD35C;border-color:#FFC94D"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 20h16"/></svg>Download CV</a>
     <p style="margin:18px 0 0"><a class="btn btn-email" href="mailto:t2289120@gmail.com"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>t2289120@gmail.com</a> <a class="btn btn-whatsapp" href="https://wa.me/8801938454742?text=Hi%20Sohag%2C%20I%27m%20interested%20in%20your%20Reddit%20growth%20and%20crypto%20marketing%20services." target="_blank" rel="noopener" style="margin-left:8px"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>Chat on WhatsApp</a></p>
-    <p class="audit-line">Not sure where to start? <a href="#audit">Claim a Free Reddit &amp; Community Audit</a> — no charge, no obligation.</p>
+    <p class="audit-line">Not sure where to start? The free audit is the easiest first step — no charge, no obligation.</p>
     <p style="margin:16px 0 0"><a class="btn btn-primary" href="mailto:t2289120@gmail.com?subject=Free%20Reddit%20%26%20Community%20Audit">Claim a Free Reddit &amp; Community Audit</a></p>
     <p class="signoff">Sohag Howlader · Khulna, Bangladesh</p>
   </div>
@@ -992,7 +984,7 @@ section{perspective:1400px;perspective-origin:50% 0}
     <span><a href="https://www.upwork.com/freelancers/~01016824271b80ad9d" target="_blank" rel="noopener">Upwork Profile</a> · <a href="mailto:t2289120@gmail.com">t2289120@gmail.com</a> · Khulna, Bangladesh · $10/hr · 100% JSS</span>
   </div>
   <div class="wrap" style="text-align:center"><p class="visitor-wrap"><span class="visitor-badge"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>Visitors <b id="visitorCount">…</b></span></p></div>
-  <div class="wrap footnote">* Profile details, rating and stats shown from Sohag's public Upwork profile. Top 33% ranking via UpworkMRR public listing at time of building.</div>
+  <div class="wrap footnote">* Profile details, rating and stats shown from Sohag's public Upwork profile. Top 33% ranking via the Upwork MRR public listing at time of building.</div>
   <div class="wrap footnote" style="margin-top:6px">Sohag Howlader provides Reddit marketing, crypto marketing, Web3 community growth, DeFi &amp; NFT outreach, and Discord &amp; Telegram community management for clients worldwide — based in Khulna, Bangladesh, hiring and payments securely through Upwork at $10/hr. Contact: <a href="mailto:t2289120@gmail.com">t2289120@gmail.com</a> · <a href="https://www.upwork.com/freelancers/~01016824271b80ad9d" target="_blank" rel="noopener">Upwork profile</a>.</div>
 </footer>
 
@@ -1061,14 +1053,12 @@ section{perspective:1400px;perspective-origin:50% 0}
     });
   }
   document.querySelectorAll('.work-card,.service,.why-card,.step').forEach(function(el){ bind(el, maxCard); });
-  var cube = document.querySelector('.cube-scene');
   var badges = document.querySelectorAll('.float-badge');
   var ticking = false;
   window.addEventListener('scroll', function(){
     if(ticking) return; ticking = true;
     requestAnimationFrame(function(){
       var y = window.scrollY || 0;
-      if(cube) cube.style.translate = '0 ' + Math.min(y * .06, 26).toFixed(1) + 'px';
       badges.forEach(function(b, i){ b.style.translate = '0 ' + Math.min(y * (i ? .045 : .03), 20).toFixed(1) + 'px'; });
       ticking = false;
     });
